@@ -37,7 +37,6 @@ http://localhost:3000
   "name": "Pedro",
   "email": "pedro@email.com"
 }
-```
 
 ## Respostas
 
